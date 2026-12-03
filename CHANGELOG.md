@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.82](https://github.com/icoretech/warden-mcp/compare/v0.2.81...v0.2.82) (2026-12-03)
+
+
+### Dependencies
+
+* update dependency @biomejs/biome to v2.6.10 ([#292](https://github.com/icoretech/warden-mcp/issues/292)) ([1f3221f](https://github.com/icoretech/warden-mcp/commit/1f3221fc4046190ef08d4e2458407c1208ed4476))
+
 ## [0.2.81](https://github.com/icoretech/warden-mcp/compare/v0.2.80...v0.2.81) (2026-11-27)
 
 
