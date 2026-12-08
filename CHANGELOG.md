@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.84](https://github.com/icoretech/warden-mcp/compare/v0.2.83...v0.2.84) (2026-12-08)
+
+
+### Dependencies
+
+* refresh npm lockfile and CI actions ([5396dff](https://github.com/icoretech/warden-mcp/commit/5396dffc5a0b422ceee3dcef6287057984c61e7f))
+* update dependency form-data to v4.0.7 ([#298](https://github.com/icoretech/warden-mcp/issues/298)) ([884f5cd](https://github.com/icoretech/warden-mcp/commit/884f5cd33faa3e36e846b34c24e82fb82ae58982))
+
 ## [0.2.83](https://github.com/icoretech/warden-mcp/compare/v0.2.82...v0.2.83) (2026-12-04)
 
 
