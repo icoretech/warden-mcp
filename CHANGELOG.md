@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.85](https://github.com/icoretech/warden-mcp/compare/v0.2.84...v0.2.85) (2026-12-11)
+
+
+### Dependencies
+
+* update dependency @types/node to ^22.20.8 ([#303](https://github.com/icoretech/warden-mcp/issues/303)) ([d386200](https://github.com/icoretech/warden-mcp/commit/d386200dd65afe9f1e34f38d28e708e6c95cb38e))
+
 ## [0.2.84](https://github.com/icoretech/warden-mcp/compare/v0.2.83...v0.2.84) (2026-12-08)
 
 
