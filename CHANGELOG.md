@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.87](https://github.com/icoretech/warden-mcp/compare/v0.2.86...v0.2.87) (2026-12-12)
+
+
+### Dependencies
+
+* update dependency @bitwarden/cli to v2026.11.2 ([#308](https://github.com/icoretech/warden-mcp/issues/308)) ([95c7df2](https://github.com/icoretech/warden-mcp/commit/95c7df20a4c6b95172867e79687ef19930bdddd7))
+
 ## [0.2.86](https://github.com/icoretech/warden-mcp/compare/v0.2.85...v0.2.86) (2026-12-11)
 
 
