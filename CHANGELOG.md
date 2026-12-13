@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.88](https://github.com/icoretech/warden-mcp/compare/v0.2.87...v0.2.88) (2026-12-13)
+
+
+### Dependencies
+
+* update dependency tsx to ^4.23.16 ([#314](https://github.com/icoretech/warden-mcp/issues/314)) ([6095ce8](https://github.com/icoretech/warden-mcp/commit/6095ce8b98c98b7762f119f0f35b405ae6d23e4d))
+
 ## [0.2.87](https://github.com/icoretech/warden-mcp/compare/v0.2.86...v0.2.87) (2026-12-12)
 
 
