@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.90](https://github.com/icoretech/warden-mcp/compare/v0.2.89...v0.2.90) (2026-12-16)
+
+
+### Dependencies
+
+* update Node to 22.24.0, Biome to 2.6.11 and bundled semver to 7.8.6 ([b43ef2d](https://github.com/icoretech/warden-mcp/commit/b43ef2d51ad35a4bef69a10f00aa767e0076756f))
+
 ## [0.2.89](https://github.com/icoretech/warden-mcp/compare/v0.2.88...v0.2.89) (2026-12-15)
 
 
