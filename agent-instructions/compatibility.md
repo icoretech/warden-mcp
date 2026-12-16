@@ -16,7 +16,7 @@ automation.
 ## Upgrade Rules
 
 - Keep Biome exactly pinned and update its schema with the package; release-please owns generated `CHANGELOG.md` formatting.
-- Use Node 22.23.5 and the npm version range in `package.json#engines.npm` for
+- Use Node 22.24.0 and the npm version range in `package.json#engines.npm` for
   lockfile maintenance. CI and Docker install npm from that range; publishing
   uses a separate npm version. Preserve direct dependency ranges and
   compatibility overrides in `package.json`.

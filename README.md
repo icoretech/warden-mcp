@@ -28,8 +28,7 @@ simplest and most portable setup for desktop agents.
 
 Prerequisites:
 
-- Node.js 22.x
-- npm 10.x
+- Node.js 22 and npm 10 within the [supported ranges](#runtime-requirements)
 - a Vaultwarden or Bitwarden account
 - either a Bitwarden API key pair or username/password login
 
@@ -254,8 +253,8 @@ default. If you use a bind mount, make it writable by uid/gid `1000`.
 
 ## Runtime Requirements
 
-`warden-mcp` requires Node.js 22.x and npm 10.x when running from npm or source.
-The Docker image includes the supported Node runtime.
+Use Node.js 22 and npm 10 within the `engines` ranges in
+[`package.json`](package.json). The Docker image includes the supported runtime.
 
 The server resolves `bw` in this order:
 
@@ -263,15 +262,18 @@ The server resolves `bw` in this order:
 2. bundled `@bitwarden/cli` dependency
 3. system `bw` from `PATH`
 
-The bundled `@bitwarden/cli` version is currently `2026.10.1`. This project keeps
-that version vetted instead of blindly tracking every upstream release, because
-auth and unlock behavior can change in ways that break automation.
-
-If `bw` is missing, install the CLI explicitly or point `BW_BIN` to a known
-binary:
+Each release pins `@bitwarden/cli` because changes to authentication and unlock
+behavior can break automation. If `bw` is missing, install the version used by
+the latest published server.
 
 ```bash
-npm install -g @bitwarden/cli@2026.10.1
+bw_version=$(npm view @icoretech/warden-mcp@latest dependencies.@bitwarden/cli)
+npm install -g "@bitwarden/cli@${bw_version:?}"
+```
+
+To select an existing binary, set `BW_BIN` when starting the server.
+
+```bash
 BW_BIN=/absolute/path/to/bw npx -y @icoretech/warden-mcp@latest --stdio
 ```
 

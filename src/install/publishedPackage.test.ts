@@ -65,12 +65,13 @@ test('published package installs the vetted CLI dependency tree in a clean consu
     .parse(JSON.parse(await readFile(cliManifest, 'utf8')));
   assert.equal(cli.version, packageJson.dependencies['@bitwarden/cli']);
   const cliRequire = createRequire(cliManifest);
-  const forgeManifest = cliRequire.resolve('node-forge/package.json');
-  const forge = z
-    .object({ version: z.string() })
-    .parse(JSON.parse(await readFile(forgeManifest, 'utf8')));
-
-  assert.equal(forge.version, packageJson.overrides['node-forge']);
+  for (const name of ['node-forge', 'semver'] as const) {
+    const dependencyManifest = cliRequire.resolve(`${name}/package.json`);
+    const dependency = z
+      .object({ version: z.string() })
+      .parse(JSON.parse(await readFile(dependencyManifest, 'utf8')));
+    assert.equal(dependency.version, packageJson.overrides[name], name);
+  }
   const result = await run(process.execPath, [
     join(dirname(cliManifest), cli.bin.bw),
     '--version',
