@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.16](https://github.com/icoretech/warden-mcp/compare/claude-plugin-v0.2.15...claude-plugin-v0.2.16) (2026-12-18)
+
+
+### Dependencies
+
+* update dependency @icoretech/warden-mcp to v0.2.91 ([#329](https://github.com/icoretech/warden-mcp/issues/329)) ([39daf43](https://github.com/icoretech/warden-mcp/commit/39daf431f3b8e15561a71dffaae452d4ecaeaa2c))
+
 ## [0.2.15](https://github.com/icoretech/warden-mcp/compare/claude-plugin-v0.2.14...claude-plugin-v0.2.15) (2026-12-17)
 
 
