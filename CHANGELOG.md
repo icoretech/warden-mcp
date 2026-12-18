@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.91](https://github.com/icoretech/warden-mcp/compare/v0.2.90...v0.2.91) (2026-12-18)
+
+
+### Dependencies
+
+* update dependency @modelcontextprotocol/sdk to ^1.32.3 ([#325](https://github.com/icoretech/warden-mcp/issues/325)) ([d050b09](https://github.com/icoretech/warden-mcp/commit/d050b0906bcfcf8b7402b7bb2d3538b28aa20aa8))
+* update dependency typescript to ^7.1.2 ([#326](https://github.com/icoretech/warden-mcp/issues/326)) ([eeafea2](https://github.com/icoretech/warden-mcp/commit/eeafea20bd296fe54b0e6581d1b745c61a37e3fc))
+
 ## [0.2.90](https://github.com/icoretech/warden-mcp/compare/v0.2.89...v0.2.90) (2026-12-16)
 
 
