@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.92](https://github.com/icoretech/warden-mcp/compare/v0.2.91...v0.2.92) (2026-12-19)
+
+
+### Dependencies
+
+* update dependency playwright to v1.66.1 ([#327](https://github.com/icoretech/warden-mcp/issues/327)) ([58ff145](https://github.com/icoretech/warden-mcp/commit/58ff1456f56854ff3746505f6e3069dbdfd50cc6))
+
 ## [0.2.91](https://github.com/icoretech/warden-mcp/compare/v0.2.90...v0.2.91) (2026-12-18)
 
 
