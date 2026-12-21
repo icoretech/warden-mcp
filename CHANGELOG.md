@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.93](https://github.com/icoretech/warden-mcp/compare/v0.2.92...v0.2.93) (2026-12-21)
+
+
+### Dependencies
+
+* update vaultwarden/server docker tag to v1.38.0 ([#334](https://github.com/icoretech/warden-mcp/issues/334)) ([ecb52d8](https://github.com/icoretech/warden-mcp/commit/ecb52d85a3eefbdeaf021594f32843685883b076))
+
 ## [0.2.92](https://github.com/icoretech/warden-mcp/compare/v0.2.91...v0.2.92) (2026-12-19)
 
 
