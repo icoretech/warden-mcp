@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.95](https://github.com/icoretech/warden-mcp/compare/v0.2.94...v0.2.95) (2026-12-27)
+
+
+### Dependencies
+
+* update bundled Koa, router, Papa Parse, parse5 and node-forge ([b4483fa](https://github.com/icoretech/warden-mcp/commit/b4483fa112a92c94bca30bf3012b99c9fa65b8dd))
+
 ## [0.2.94](https://github.com/icoretech/warden-mcp/compare/v0.2.93...v0.2.94) (2026-12-23)
 
 
