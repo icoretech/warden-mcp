@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.96](https://github.com/icoretech/warden-mcp/compare/v0.2.95...v0.2.96) (2026-12-27)
+
+
+### Dependencies
+
+* update the bundled Bitwarden CLI to use @koa/router 16.0.0 ([d011a94](https://github.com/icoretech/warden-mcp/commit/d011a9495b2b1a0dd82347a8778bf3c5f316cd28))
+
 ## [0.2.95](https://github.com/icoretech/warden-mcp/compare/v0.2.94...v0.2.95) (2026-12-27)
 
 
