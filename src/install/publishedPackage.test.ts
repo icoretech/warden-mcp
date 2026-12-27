@@ -14,6 +14,33 @@ import packageJson from '../../package.json' with { type: 'json' };
 const run = promisify(execFile);
 const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
 
+const installedPackage = z.object({
+  version: z.string().optional(),
+  dependencies: z.record(z.string(), z.unknown()).optional(),
+});
+
+function assertBundledVersions(tree: unknown) {
+  const server = installedPackage.parse(tree).dependencies?.[packageJson.name];
+  const cli = installedPackage.parse(server).dependencies?.['@bitwarden/cli'];
+  const expected = new Map(Object.entries(packageJson.overrides));
+  const seen = new Set<string>();
+
+  function checkDependencies(owner: unknown) {
+    const { dependencies } = installedPackage.parse(owner);
+    for (const [name, dependency] of Object.entries(dependencies ?? {})) {
+      if (expected.has(name)) {
+        const { version } = installedPackage.parse(dependency);
+        assert.equal(version, expected.get(name), name);
+        seen.add(name);
+      }
+      checkDependencies(dependency);
+    }
+  }
+
+  checkDependencies(cli);
+  assert.deepEqual(seen, new Set(expected.keys()));
+}
+
 test('published package installs the vetted CLI dependency tree in a clean consumer', {
   timeout: 120_000,
 }, async (t) => {
@@ -55,23 +82,16 @@ test('published package installs the vetted CLI dependency tree in a clean consu
     .parse(JSON.parse(await readFile(installedManifest, 'utf8')));
   assert.equal(installed.version, packageJson.version);
   const installedRequire = createRequire(installedManifest);
-  await run('npm', ['ls', '--all', '--omit=dev', '--json'], {
+  const listing = await run('npm', ['ls', '--all', '--omit=dev', '--json'], {
     cwd: directory,
     maxBuffer: 8 * 1024 * 1024,
   });
+  assertBundledVersions(JSON.parse(listing.stdout));
   const cliManifest = installedRequire.resolve('@bitwarden/cli/package.json');
   const cli = z
     .object({ version: z.string(), bin: z.object({ bw: z.string() }) })
     .parse(JSON.parse(await readFile(cliManifest, 'utf8')));
   assert.equal(cli.version, packageJson.dependencies['@bitwarden/cli']);
-  const cliRequire = createRequire(cliManifest);
-  for (const name of ['node-forge', 'semver'] as const) {
-    const dependencyManifest = cliRequire.resolve(`${name}/package.json`);
-    const dependency = z
-      .object({ version: z.string() })
-      .parse(JSON.parse(await readFile(dependencyManifest, 'utf8')));
-    assert.equal(dependency.version, packageJson.overrides[name], name);
-  }
   const result = await run(process.execPath, [
     join(dirname(cliManifest), cli.bin.bw),
     '--version',
