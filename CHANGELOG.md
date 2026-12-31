@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.100](https://github.com/icoretech/warden-mcp/compare/v0.2.99...v0.2.100) (2026-12-31)
+
+
+### Dependencies
+
+* update dependency node-forge to v1.7.0 ([#357](https://github.com/icoretech/warden-mcp/issues/357)) ([26d26cf](https://github.com/icoretech/warden-mcp/commit/26d26cf181efe14cf41f8d8b7c47dc3a9ab1b646))
+
 ## [0.2.99](https://github.com/icoretech/warden-mcp/compare/v0.2.98...v0.2.99) (2026-12-29)
 
 
