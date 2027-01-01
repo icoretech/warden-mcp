@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.101](https://github.com/icoretech/warden-mcp/compare/v0.2.100...v0.2.101) (2027-01-01)
+
+
+### Dependencies
+
+* update dependency @koa/router to v16.1.0 ([#341](https://github.com/icoretech/warden-mcp/issues/341)) ([63e8766](https://github.com/icoretech/warden-mcp/commit/63e876658e9cbe33c0fff70e35acc7063ae1e968))
+
 ## [0.2.100](https://github.com/icoretech/warden-mcp/compare/v0.2.99...v0.2.100) (2026-12-31)
 
 
